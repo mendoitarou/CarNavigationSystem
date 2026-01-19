@@ -1,0 +1,2 @@
+# CarNavigationSystem
+自作カーナビ。RaspberryPiで動作予定。自分に作れという圧をかけるためにPublic。
